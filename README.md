@@ -2,6 +2,14 @@
 
 Versão **1.14.0**. Automação Python de ponta a ponta: lê PDF, imagem e Excel, confere os saldos e publica planilha, relatório e logs. O Gemini ajuda a analisar exceções; regras obrigatórias do Python continuam valendo. No lote fornecido: **17 arquivos, 12 incluídos, 3 excluídos, 2 pendentes de decisão e R$ 4.114.372,29 no total**. Dados fictícios.
 
+## Conferência com dados fictícios · 30 s
+
+De 17 arquivos, 12 entram no fechamento, três ficam de fora e dois exigem revisão. Veja como conferir uma divergência de R$ 1.080,00 no relatório.
+
+[![Relatório de outubro com a diferença entre o saldo declarado e a soma dos lançamentos.](https://raw.githubusercontent.com/felipexxxxx/felipexxxxx/main/demos/goener/preview.webp)](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/goener/demo.mp4)
+
+[Baixar vídeo em MP4](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/goener/demo.mp4) · [Ver demonstração e fontes](https://github.com/felipexxxxx/felipexxxxx/tree/main/demos/goener)
+
 ## 1. Usar sem conhecer o código
 
 ### Preparar uma vez
